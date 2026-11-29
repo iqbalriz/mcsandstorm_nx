@@ -42,6 +42,7 @@ Because the Tegra X1 CPU in the Nintendo Switch natively supports 32-bit ARM (AA
 - **Sound:** The game's music, voices and effects (Ogg Vorbis) played through the Switch's audio output.
 - **Movies:** The Gameloft logo and the cutscenes (MP4) play when the game asks for them (decoded by FFmpeg, LGPL). Any button or a touch skips one, and `movies = false` in `config.ini` turns them off.
 - **SaltyNX overlays:** With [SaltyNX](https://github.com/masagrator/SaltyNX) 0.7 or later installed, the frame rate and resolution show in Status Monitor and its forks: the port writes the frame times that SaltyNX's NX-FPS plugin would. `[overlays] saltynx = false` in `config.ini` turns it off.
+- **Saves & HOME menu:** Progress is saved on the SD card; HOME and sleep pause and resume the game.
 - **Atmosphère & Sphaira Integration:** A dedicated launcher NRO registers a HOME menu forwarder icon.
 
 ---
